@@ -73,4 +73,13 @@
     transform: none;
     transition: none;
   }
+
+  .testimonial-scroller {
+    overflow-x: auto;
+    padding-bottom: 10px;
+  }
+
+  .testimonial-scroller__track {
+    animation: none;
+  }
 }

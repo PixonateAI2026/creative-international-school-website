@@ -1,5 +1,7 @@
+import { Link } from 'react-router-dom';
 import PageTransition from '../../components/common/PageTransition.jsx';
 import SectionTitle from '../../components/common/SectionTitle.jsx';
+import { learningSpaces } from '../../data/learningSpaces.js';
 
 export default function LearningSpace() {
   return (
@@ -12,21 +14,22 @@ export default function LearningSpace() {
         </div>
       </section>
       <section className="section">
-        <div className="container">
-          <SectionTitle title="Learning Areas" text="Every space encourages attention, participation, and curiosity." />
-          <div className="feature-grid">
-            <article className="feature">
-              <h3>Library</h3>
-              <p>Daily reading habits, reference work, storytelling, and quiet study.</p>
-            </article>
-            <article className="feature">
-              <h3>Labs</h3>
-              <p>Science, mathematics, and computer activities with supervised practice.</p>
-            </article>
-            <article className="feature">
-              <h3>Sports</h3>
-              <p>Fitness, teamwork, competition, and confidence through regular play.</p>
-            </article>
+        <div className="container learning-space-page">
+          <SectionTitle
+            title="Learning Areas"
+            text="Every space encourages attention, participation, curiosity, and hands-on learning."
+          />
+          <div className="learning-space-grid">
+            {learningSpaces.map((space) => (
+              <Link className="learning-space-card" to={`/learning-space/${space.slug}`} key={space.slug}>
+                <img src={space.image} alt={space.title} />
+                <div>
+                  <span>{space.eyebrow}</span>
+                  <h3>{space.title}</h3>
+                  <p>{space.summary}</p>
+                </div>
+              </Link>
+            ))}
           </div>
         </div>
       </section>

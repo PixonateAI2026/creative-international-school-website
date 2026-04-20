@@ -1,31 +1,99 @@
+import { useState } from 'react';
 import PageTransition from '../../components/common/PageTransition.jsx';
 import Button from '../../components/common/Button.jsx';
 import SectionTitle from '../../components/common/SectionTitle.jsx';
 
+const currentYearPamphlets = [
+  '/gallery/2026-27-admission-pamplet/01.jpg',
+  '/gallery/2026-27-admission-pamplet/02.jpg',
+  '/gallery/2026-27-admission-pamplet/03.jpg',
+];
+
 export default function Admission() {
+  const [showPamphlet, setShowPamphlet] = useState(false);
+
   return (
     <PageTransition>
-      <section className="section admission">
-        <div className="container split">
-          <div>
-            <SectionTitle
-              eyebrow="Admission"
-              title="Admissions open for 2026-27"
-              text="Meet the admissions team, visit the campus, and complete the application with the required documents."
-            />
-            <ol className="steps">
-              <li>Submit enquiry</li>
-              <li>Campus visit and interaction</li>
-              <li>Document verification</li>
-              <li>Fee confirmation</li>
-            </ol>
-            <Button to="/contact">Enquire Now</Button>
-          </div>
-          <img
-            src="https://images.unsplash.com/photo-1588075592446-265fd1e6e76f?auto=format&fit=crop&w=900&q=80"
-            alt="Teacher helping students during admission interaction"
-          />
+      <section className="page-hero page-hero--admission">
+        <div className="container">
+          <p className="eyebrow">Admission</p>
+          <h1>Admissions Open for 2026-27</h1>
+          <p>Begin your child’s learning journey with Creative International School.</p>
         </div>
+      </section>
+
+      <section className="section admission">
+        <div className="container admission__grid">
+          <div className="admission__content">
+            <SectionTitle
+              eyebrow="Admission Process"
+              
+              
+            />
+            <div className="admission__highlights" aria-label="Admission highlights">
+              <span>Campus visit</span>
+              <span>Document guidance</span>
+              <span>Fee confirmation</span>
+            </div>
+            <ol className="steps">
+              <li>
+                <span>01</span>
+                <strong>Submit enquiry</strong>
+                Share the student details and preferred class with our team.
+              </li>
+              <li>
+                <span>02</span>
+                <strong>Campus visit and interaction</strong>
+                Visit the school, meet the team, and understand the learning environment.
+              </li>
+              <li>
+                <span>03</span>
+                <strong>Document verification</strong>
+                Complete the required documents with guidance from the admission desk.
+              </li>
+              <li>
+                <span>04</span>
+                <strong>Fee confirmation</strong>
+                Confirm the admission after fee and seat availability details are shared.
+              </li>
+            </ol>
+            <div className="admission__actions">
+              <Button to="/contact">Enquire Now</Button>
+              <button
+                className="see-more"
+                type="button"
+                onClick={() => setShowPamphlet((current) => !current)}
+              >
+                {showPamphlet ? 'Show Less' : 'See More'}
+              </button>
+            </div>
+          </div>
+          <figure className="admission__preview">
+            <img
+              className="admission__image"
+              src={currentYearPamphlets[1]}
+              alt="Admission pamphlet 2026-27"
+            />
+            
+
+          </figure>
+        </div>
+
+        {showPamphlet ? (
+          <div className="container admission-pamphlet">
+            <SectionTitle
+              eyebrow="Admission Pamphlet"
+              title="Admission Pamphlet 2026-27"
+            />
+            <div className="admission-pamphlet__grid">
+              {currentYearPamphlets.map((image, index) => (
+                <figure className="admission-pamphlet__item" key={image}>
+                  <img src={image} alt={`Admission pamphlet 2026-27 page ${index + 1}`} />
+                </figure>
+              ))}
+            </div>
+          </div>
+        ) : null}
       </section>
     </PageTransition>
   );

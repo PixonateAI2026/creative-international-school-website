@@ -6,7 +6,7 @@ import Infrastructure from '../../components/sections/Infrastructure.jsx';
 import PageTransition from '../../components/common/PageTransition.jsx';
 import PhotoGalleryPreview from '../../components/sections/PhotoGalleryPreview.jsx';
 import SectionTitle from '../../components/common/SectionTitle.jsx';
-import TestimonialCard from '../../components/sections/TestimonialCard.jsx';
+import TestimonialScroller from '../../components/sections/TestimonialScroller.jsx';
 import { testimonials } from '../../data/testimonials.js';
 
 export default function Home() {
@@ -40,11 +40,7 @@ export default function Home() {
               title="Trusted by students and parents"
               text="Hear what parents have to say about us."
             />
-            <div className="testimonial-grid">
-              {testimonials.map((testimonial) => (
-                <TestimonialCard key={testimonial.name} testimonial={testimonial} />
-              ))}
-            </div>
+            <TestimonialScroller testimonials={testimonials} />
             <div className="section-actions">
               <Button to="/testimonials" variant="outline">View All Testimonials</Button>
             </div>

@@ -7,6 +7,7 @@ import Faculty from '../pages/About/Faculty.jsx';
 import Support from '../pages/About/Support.jsx';
 import Disclosure from '../pages/About/Disclosure.jsx';
 import LearningSpace from '../pages/LearningSpace/LearningSpace.jsx';
+import LearningSpaceDetail from '../pages/LearningSpace/LearningSpaceDetail.jsx';
 import Admission from '../pages/Admission/Admission.jsx';
 import Testimonials from '../pages/Testimonials/Testimonials.jsx';
 import Gallery from '../pages/Gallery/Gallery.jsx';
@@ -23,6 +24,7 @@ export default function AppRoutes() {
       <Route path="/about/support" element={<Support />} />
       <Route path="/about/disclosure" element={<Disclosure />} />
       <Route path="/learning-space" element={<LearningSpace />} />
+      <Route path="/learning-space/:slug" element={<LearningSpaceDetail />} />
       <Route path="/admission" element={<Admission />} />
       <Route path="/testimonials" element={<Testimonials />} />
       <Route path="/gallery" element={<Gallery />} />

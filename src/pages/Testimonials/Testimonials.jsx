@@ -1,6 +1,6 @@
 import PageTransition from '../../components/common/PageTransition.jsx';
 import SectionTitle from '../../components/common/SectionTitle.jsx';
-import TestimonialCard from '../../components/sections/TestimonialCard.jsx';
+import TestimonialScroller from '../../components/sections/TestimonialScroller.jsx';
 import { testimonials } from '../../data/testimonials.js';
 
 export default function Testimonials() {
@@ -25,11 +25,7 @@ export default function Testimonials() {
             <span>Learning with care</span>
             <span>Confidence beyond classrooms</span>
           </div>
-          <div className="testimonial-grid">
-            {testimonials.map((testimonial) => (
-              <TestimonialCard key={testimonial.name} testimonial={testimonial} />
-            ))}
-          </div>
+          <TestimonialScroller testimonials={testimonials} className="testimonial-scroller--page" />
         </div>
       </section>
     </PageTransition>

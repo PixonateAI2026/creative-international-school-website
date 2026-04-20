@@ -35,8 +35,8 @@ export default function AboutPreview() {
               <span>classes</span>
             </div>
             <div className="about-preview__stat about-preview__stat--pink">
-              <strong>38+</strong>
-              <span>Faculty members</span>
+              <strong>2017</strong>
+              <span>Established</span>
             </div>
           </div>
           <div className="about-preview__actions">

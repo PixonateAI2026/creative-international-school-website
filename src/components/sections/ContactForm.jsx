@@ -4,18 +4,18 @@ export default function ContactForm() {
   return (
     <form className="contact-form">
       <label>
-        Name
-        <input type="text" name="name" placeholder="Your name" />
+        Full Name *
+        <input type="text" name="name" placeholder="Full Name" required />
       </label>
       <label>
-        Email
-        <input type="email" name="email" placeholder="you@example.com" />
+        Email *
+        <input type="email" name="email" placeholder="Email" required />
       </label>
       <label>
-        Message
-        <textarea name="message" rows="5" placeholder="How can we help?" />
+        Comment or Message *
+        <textarea name="message" rows="5" placeholder="Comment or Message" required />
       </label>
-      <Button type="submit">Send Message</Button>
+      <Button type="submit">Submit</Button>
     </form>
   );
 }
