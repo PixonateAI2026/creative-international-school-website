@@ -1,0 +1,25 @@
+:root {
+  --color-ink: #252829;
+  --color-muted: #626b70;
+  --color-paper: #ffffff;
+  --color-soft: #f8fbfb;
+  --color-soft-strong: #e7f6f3;
+  --color-line: #dce9eb;
+  --color-primary: #00888d;
+  --color-primary-dark: #00646a;
+  --color-accent: #cf1685;
+  --color-accent-dark: #9c126b;
+  --color-lime: #8fbd21;
+  --color-gold: #f3cc16;
+  --color-orange: #ef6a24;
+  --color-violet: #7a2c91;
+  --color-red: #c8232c;
+  --color-sky: #22a7d8;
+  --color-deep: #252829;
+  --brand-gradient: linear-gradient(135deg, #cf1685 0%, #00888d 24%, #8fbd21 46%, #f3cc16 62%, #ef6a24 78%, #7a2c91 100%);
+  --shadow: 0 22px 60px rgba(37, 40, 41, 0.14);
+  --shadow-soft: 0 12px 32px rgba(37, 40, 41, 0.09);
+  --radius: 8px;
+  --container: 1160px;
+  --font-main: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
