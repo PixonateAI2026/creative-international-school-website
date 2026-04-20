@@ -4,6 +4,11 @@ import SectionTitle from '../../components/common/SectionTitle.jsx';
 import { learningSpaces } from '../../data/learningSpaces.js';
 
 export default function LearningSpace() {
+  const remainder = learningSpaces.length % 3;
+  const gridClassName = `learning-space-grid ${
+    remainder === 1 ? 'learning-space-grid--remainder-one' : ''
+  } ${remainder === 2 ? 'learning-space-grid--remainder-two' : ''}`.trim();
+
   return (
     <PageTransition>
       <section className="page-hero page-hero--learning">
@@ -19,7 +24,7 @@ export default function LearningSpace() {
             title="Learning Areas"
             text="Every space encourages attention, participation, curiosity, and hands-on learning."
           />
-          <div className="learning-space-grid">
+          <div className={gridClassName}>
             {learningSpaces.map((space) => (
               <Link className="learning-space-card" to={`/learning-space/${space.slug}`} key={space.slug}>
                 <img src={space.image} alt={space.title} />

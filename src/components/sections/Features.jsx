@@ -42,7 +42,7 @@ export default function Features() {
           title="Creative International School"
           text="A modern learning environment with thoughtful facilities, caring teachers, and programs that support every child."
         />
-        <div className="feature-grid">
+        <div className={`feature-grid ${features.length === 5 ? 'feature-grid--five' : ''}`.trim()}>
           {features.map((feature) => (
             <article className="feature" key={feature.title}>
               <img src={feature.image} alt={feature.title} />

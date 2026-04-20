@@ -47,6 +47,26 @@ export default function Navbar() {
                 openDropdown === item.label ? 'nav-menu__item--dropdown-open' : ''
               }`}
               key={item.label}
+              onMouseEnter={() => {
+                if (item.children) {
+                  setOpenDropdown(item.label);
+                }
+              }}
+              onMouseLeave={() => {
+                if (item.children) {
+                  setOpenDropdown(null);
+                }
+              }}
+              onFocus={() => {
+                if (item.children) {
+                  setOpenDropdown(item.label);
+                }
+              }}
+              onBlur={(event) => {
+                if (item.children && !event.currentTarget.contains(event.relatedTarget)) {
+                  setOpenDropdown(null);
+                }
+              }}
             >
               <div className="nav-menu__row">
                 <NavLink to={item.href} onClick={closeMenu}>
