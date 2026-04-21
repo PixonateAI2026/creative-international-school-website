@@ -37,21 +37,15 @@ export default function Contact() {
 
   return (
     <PageTransition>
-      <section className="section contact-page">
-        <div className="contact-map" aria-label="School location map">
-          <iframe
-            src={mapEmbedUrl}
-            title="Creative International School location map"
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-          />
-          <div className="contact-map__card">
-            <span>Find Us</span>
-            <strong>Creative International School</strong>
-            <p>{schoolContact.address}</p>
-          </div>
+      <section className="page-hero page-hero--contact">
+        <div className="container">
+          <p className="eyebrow">Contact Us</p>
+          <h1>Your Passport to Educational and Professional Brilliance</h1>
+          <p>Contact us and we will unlock a whole world of opportunities for you!</p>
         </div>
+      </section>
 
+      <section className="section contact-page">
         <div className="container contact-page__grid">
           <div className="contact-page__content">
             <SectionTitle title="Contact Info" />
@@ -64,6 +58,8 @@ export default function Contact() {
                 <ContactIcon type="phone" />
                 <p>
                   <a href={`tel:${schoolContact.phone}`}>{schoolContact.phone}</a>
+                  <br />
+                  <a href={`tel:${schoolContact.mobile}`}>{schoolContact.mobile}</a>
                 </p>
               </article>
               <article>
@@ -98,6 +94,20 @@ export default function Contact() {
               <h2>Get in Touch with Us</h2>
             </div>
             <ContactForm />
+          </div>
+        </div>
+
+        <div className="contact-map" aria-label="School location map">
+          <iframe
+            src={mapEmbedUrl}
+            title="Creative International School location map"
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+          />
+          <div className="contact-map__card">
+            <span>Find Us</span>
+            <strong>Creative International School</strong>
+            <p>{schoolContact.address}</p>
           </div>
         </div>
       </section>

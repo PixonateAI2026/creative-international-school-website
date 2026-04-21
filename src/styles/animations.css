@@ -62,16 +62,78 @@
   transition-delay: 320ms;
 }
 
+.page-hero {
+  animation: pageHeroImageReveal 900ms ease-out both;
+}
+
+.page-hero .eyebrow,
+.page-hero h1,
+.page-hero p:not(.eyebrow) {
+  opacity: 0;
+  animation: pageHeroTextBounce 780ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.page-hero .eyebrow {
+  animation-delay: 520ms;
+}
+
+.page-hero h1 {
+  animation-delay: 660ms;
+}
+
+.page-hero p:not(.eyebrow) {
+  animation-delay: 800ms;
+}
+
+@keyframes pageHeroImageReveal {
+  from {
+    background-size: 108%;
+    filter: saturate(0.86) brightness(0.9);
+  }
+
+  to {
+    background-size: 100%;
+    filter: saturate(1) brightness(1);
+  }
+}
+
+@keyframes pageHeroTextBounce {
+  0% {
+    opacity: 0;
+    transform: translateY(28px) scale(0.96);
+  }
+
+  64% {
+    opacity: 1;
+    transform: translateY(-7px) scale(1.015);
+  }
+
+  82% {
+    transform: translateY(3px) scale(0.995);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .reveal,
   .home-reveal .feature,
   .home-reveal .testimonial-card,
   .home-reveal .stats > div,
   .home-reveal .about-preview__highlights span,
-  .home-reveal .about-preview__media {
+  .home-reveal .about-preview__media,
+  .page-hero,
+  .page-hero .eyebrow,
+  .page-hero h1,
+  .page-hero p:not(.eyebrow) {
     opacity: 1;
     transform: none;
+    filter: none;
     transition: none;
+    animation: none;
   }
 
   .testimonial-scroller {

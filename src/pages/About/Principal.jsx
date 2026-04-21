@@ -37,7 +37,7 @@ export default function Principal() {
 
           <div className="principal-page__media">
             <img
-              src={img}
+              src={""}
               alt="Ms. Anita Chaudhari, principal"
             />
             <div className="principal-page__badge">

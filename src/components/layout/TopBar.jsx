@@ -53,6 +53,14 @@ export default function TopBar() {
           <Link className="topbar__disclosure" to="/about/disclosure">
             Mandatory Disclosure
           </Link>
+          <a
+            className="topbar__disclosure"
+            href="/disclosures/Mandatory-Disclosure-Details-_-SARAS-4.0.pdf"
+            target="_blank"
+            rel="noreferrer"
+          >
+            SARAS
+          </a>
           {topbarLinks.map((item) => (
             <a
               className="topbar__icon-link"

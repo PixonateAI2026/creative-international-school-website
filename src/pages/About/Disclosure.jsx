@@ -3,38 +3,90 @@ import SectionTitle from '../../components/common/SectionTitle.jsx';
 
 const disclosureDocuments = [
   {
+    name: 'Recognition Certificate',
+    file: 'Recognition Certificate.pdf',
+  },
+  {
+    name: 'SARAS Mandatory Disclosure Details',
+    file: 'Mandatory-Disclosure-Details-_-SARAS-4.0.pdf',
+  },
+  {
+    name: 'Affiliation Letter',
+    file: 'Affiliation-Letter.pdf',
+  },
+  {
+    name: 'School Building Certificate',
+    file: 'School Building Certificate.pdf',
+  },
+  {
+    name: 'Affidavit for CBSE Final',
+    file: 'AFFIDAVIT FOR CBSE FINAL.pdf',
+  },
+  {
     name: 'Student Strength',
-    href: '/disclosures/Student%20Strength.pdf',
+    file: 'Student Strength.pdf',
   },
   {
     name: 'School Management Committee',
-    href: '/disclosures/School%20Management%20Committee.pdf',
+    file: 'School Management Committee.pdf',
   },
   {
     name: 'School Grievance Committee',
-    href: '/disclosures/School%20Grievance%20Committee.pdf',
+    file: 'School Grievance Committee.pdf',
   },
   {
     name: 'Fire Safety Certificate',
-    href: '/disclosures/Fire%20Safety%20Certificate.pdf',
+    file: 'Fire Safety Certificate.pdf',
+  },
+  {
+    name: 'Trust Registration',
+    file: ' Trust Registration.pdf',
+  },
+  {
+    name: 'Land Certificate',
+    file: 'Land Certificate.pdf',
   },
   {
     name: 'Safe Drinking Water Certificate',
-    href: '/disclosures/Safe%20Drinking%20Water%20Certificate.pdf',
+    file: 'Safe Drinking Water Certificate.pdf',
   },
   {
     name: 'PTA Committee',
-    href: '/disclosures/PTA%20Committee.pdf',
+    file: 'PTA Committee.pdf',
+  },
+  {
+    name: 'DEO Certificate',
+    file: ' DEO Certificate.pdf',
   },
   {
     name: 'POSCO Committee',
-    href: '/disclosures/POSCO%20Committee.pdf',
+    file: 'POSCO Committee.pdf',
+  },
+  {
+    name: 'Annual Academic Calendar 2023',
+    file: 'Annual Academic Calendar 2023.pdf',
+  },
+  {
+    name: 'Natural Class Growth',
+    file: ' Natural Class Growth.pdf',
+  },
+  {
+    name: 'NOC for Affiliation of CBSE',
+    file: 'NOC for Affiliation of CBSE .pdf',
+  },
+  {
+    name: 'Trust Committee',
+    file: 'Trust Committee.pdf',
   },
   {
     name: 'Fees Structure',
-    href: '/disclosures/fees%20structure.pdf',
+    file: 'fees structure.pdf',
   },
 ];
+
+function getDisclosureHref(file) {
+  return `/disclosures/${encodeURIComponent(file)}`;
+}
 
 export default function Disclosure() {
   return (
@@ -57,7 +109,7 @@ export default function Disclosure() {
             {disclosureDocuments.map((document) => (
               <a
                 className="disclosure-card"
-                href={document.href}
+                href={getDisclosureHref(document.file)}
                 key={document.name}
                 target="_blank"
                 rel="noreferrer"

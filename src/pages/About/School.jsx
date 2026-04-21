@@ -3,8 +3,7 @@ import SectionTitle from '../../components/common/SectionTitle.jsx';
 
 const schoolFacts = [
   { value: '2017', label: 'Established with a clear academic vision' },
-  { value: 'Nursery - Std 10', label: 'Current classes with natural growth planned' },
-  { value: 'Std 12', label: 'Future senior school progression' },
+  { value: 'Nursery - Std 10', label: 'Classes' },
 ];
 
 
@@ -30,8 +29,8 @@ export default function School() {
             />
             <p>
               Creative International School was established in the year 2017. The school has
-              classes from Nursery up to Std 8th, which will naturally grow up to Std 12th in
-              subsequent years and apply for CBSE affiliation at the appropriate time.
+              classes from Nursery up to Std 10, with a student-focused learning environment for
+              steady academic and personal growth.
             </p>
             <p>
               Creative International School is recognized by the Government of Maharashtra and

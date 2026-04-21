@@ -9,7 +9,6 @@ export const navigation = [
       { label: 'Principal', href: '/about/principal' },
       { label: 'Faculty', href: '/about/faculty' },
       { label: 'Support', href: '/about/support' },
-      { label: 'Disclosure', href: '/about/disclosure' },
     ],
   },
   {
@@ -26,6 +25,7 @@ export const navigation = [
     ],
   },
   { label: 'Admission', href: '/admission' },
+  { label: 'Careers', href: '/careers' },
   { label: 'Testimonials', href: '/testimonials' },
   { label: 'Gallery', href: '/gallery' },
   { label: 'Contact', href: '/contact' },

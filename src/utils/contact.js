@@ -1,5 +1,6 @@
 export const schoolContact = {
   phone: '+91-8805943575',
+  mobile: '+91-9881448203',
   email: 'creativeshahada@gmail.com',
   address: 'Near Shri Ram City, Sector No. 2, Dongargaon, Tal. Shahada, Dist. Nandurbar - 425409. MH.',
   website: 'www.creativeinternational.org',

@@ -17,11 +17,11 @@ const galleryPreviewItems = [
     slug: '2025-26-science-exhibition-25',
   },
   {
-    category: 'Cultural',
+    category: 'Events - Culture Programms',
     slug: '2025-26-annual-function-25-photo',
   },
   {
-    category: 'Sports',
+    category: 'Sport - Pickle ball and Turf cricket',
     slug: '2025-26-sport-day-25',
   },
 ]
@@ -38,7 +38,7 @@ export default function PhotoGalleryPreview() {
         <div className="photo-gallery-preview__header">
           <div>
             <p className="eyebrow">Photo Gallery</p>
-            <h2>Co-curricular - Cultural - Sports</h2>
+            <h2>Events, Culture Programms, Pickle ball and Turf cricket</h2>
             <p>
               A glimpse of active school life where students explore talents, celebrate culture,
               and build confidence through participation.

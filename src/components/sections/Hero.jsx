@@ -3,19 +3,6 @@ import Button from '../common/Button.jsx';
 
 const heroSlides = [
   {
-    label: 'Academics',
-    theme: 'academics',
-    title: 'Focused learning with clear academic goals.',
-    text: 'Strong classroom routines, guided practice, and regular feedback keep students moving ahead.',
-    stat: 'Concept clarity',
-    detail: 'Daily practice with personal attention',
-    highlights: ['Reading routines', 'Math confidence', 'Regular feedback'],
-    accent: '#f3cc16',
-    accentSoft: 'rgba(243, 204, 22, 0.2)',
-    image:
-      'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1800&q=80',
-  },
-  {
     label: 'Smart Classrooms',
     theme: 'smart',
     title: 'Modern classrooms for curious minds.',
@@ -35,20 +22,20 @@ const heroSlides = [
     text: 'Structured sports, teamwork, discipline, and healthy competition help every child grow stronger.',
     stat: 'Team spirit',
     detail: 'Fitness, focus, and fair play in every game',
-    highlights: ['Outdoor games', 'Fitness drills', 'Healthy competition'],
+    highlights: ['Pickle ball', 'Turf cricket', 'Healthy competition'],
     accent: '#8fbd21',
     accentSoft: 'rgba(143, 189, 33, 0.2)',
     image:
       'https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&fit=crop&w=1800&q=80',
   },
   {
-    label: 'Events',
+    label: 'Latest Event',
     theme: 'events',
     title: 'Every stage builds courage and creativity.',
     text: 'Celebrations, assemblies, competitions, and cultural programs give students space to participate.',
     stat: 'Creative voice',
     detail: 'Programs that help students speak, perform, and lead',
-    highlights: ['Cultural programs', 'Competitions', 'Stage confidence'],
+    highlights: ['Culture Programms', 'Competitions', 'Stage confidence'],
     accent: '#cf1685',
     accentSoft: 'rgba(207, 22, 133, 0.2)',
     image:
@@ -91,7 +78,6 @@ export default function Hero() {
           <h1>{currentSlide.title}</h1>
           <p>{currentSlide.text}</p>
           <div className="hero__actions">
-            <Button to="/admission">Apply Now</Button>
             <Button to="/about/school" variant="secondary">
               Know Our School
             </Button>

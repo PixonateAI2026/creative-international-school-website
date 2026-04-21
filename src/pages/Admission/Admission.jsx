@@ -9,6 +9,14 @@ const currentYearPamphlets = [
   '/gallery/2026-27-admission-pamplet/03.jpg',
 ];
 
+const requiredDocuments = [
+  'Aadhar Card',
+  'L.C Certificate',
+  'Photo',
+  'Birth Certificate',
+  'Report Card',
+];
+
 export default function Admission() {
   const [showPamphlet, setShowPamphlet] = useState(false);
 
@@ -23,8 +31,32 @@ export default function Admission() {
       </section>
 
       <section className="section admission">
-        <div className="container admission__grid">
-          <div className="admission__content">
+        <div className="container admission__stack">
+          <div className="admission-form-panel">
+            <SectionTitle eyebrow="Admission Form" title="Student Admission Form" />
+            <form className="contact-form admission-form" onSubmit={(event) => event.preventDefault()}>
+              <label>
+                Student Name
+                <input type="text" name="studentName" placeholder="Student full name" />
+              </label>
+              <label>
+                Class for Admission
+                <input type="text" name="className" placeholder="Nursery to Std 10" />
+              </label>
+              <label>
+                Parent Mobile Number
+                <input type="tel" name="parentMobile" placeholder="Parent mobile number" />
+              </label>
+              <label>
+                Address
+                <textarea name="address" rows="4" placeholder="Residential address" />
+              </label>
+              <Button type="submit">Submit Form</Button>
+            </form>
+          </div>
+
+          <div className="admission__grid">
+            <div className="admission__content">
             <SectionTitle
               eyebrow="Admission Process"
               
@@ -48,8 +80,12 @@ export default function Admission() {
               </li>
               <li>
                 <span>03</span>
-                <strong>Document verification</strong>
-                Complete the required documents with guidance from the admission desk.
+                <strong>Required Document List</strong>
+                <ul className="required-documents">
+                  {requiredDocuments.map((document) => (
+                    <li key={document}>{document}</li>
+                  ))}
+                </ul>
               </li>
               <li>
                 <span>04</span>
@@ -68,15 +104,15 @@ export default function Admission() {
               </button>
             </div>
           </div>
-          <figure className="admission__preview">
-            <img
-              className="admission__image"
-              src={currentYearPamphlets[1]}
-              alt="Admission pamphlet 2026-27"
-            />
-            
+            <figure className="admission__preview">
+              <img
+                className="admission__image"
+                src={currentYearPamphlets[1]}
+                alt="Admission pamphlet 2026-27"
+              />
+            </figure>
+          </div>
 
-          </figure>
         </div>
 
         {showPamphlet ? (

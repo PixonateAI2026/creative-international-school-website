@@ -20,7 +20,7 @@ export default function Navbar() {
             <img src={logo} alt="Creative Foundation logo" />
           </span>
           <span>
-            <strong>Creative International School</strong>
+            <strong>Creative International CBSE Affiliated</strong>
             {/* <small>School</small> */}
           </span>
         </NavLink>

@@ -22,6 +22,13 @@ const supportServices = [
     text:
       'Sports are a crucial part of student growth and help develop mental health and physical fitness. Through participation in sports and games, students gain skills, experience, and confidence that support personality development.',
   },
+  {
+    title: 'Career Counselling',
+    label: 'Guidance',
+    image: 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=900&q=80',
+    text:
+      'Students receive guidance to understand their strengths, interests, study choices, and future career pathways with better clarity.',
+  },
 ];
 
 export default function Support() {
