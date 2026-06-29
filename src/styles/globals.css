@@ -1,5 +1,6 @@
 @import './variables.css';
 @import './animations.css';
+@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
 
 * {
   box-sizing: border-box;
@@ -150,18 +151,13 @@ textarea {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24x;
-  font-family: Lobster
+  gap: 8px;
 }
 
 .brand {
   display: inline-flex;
   align-items: center;
   gap: 12px;
-}
-
-.brand__text {
-  display: block;
 }
 
 .brand__mark {
@@ -187,18 +183,29 @@ textarea {
   display: block;
 }
 
-.brand strong {
-  max-width: 250px;
-  color: var(--color-primary);
-  font-size: 1.18rem;
-  font-weight: 900;
-  line-height: 1.12;
+.brand__text {
+  padding-left: 1.6rem;
+  max-width: 280px;
+  text-align: center;
+}
+
+.brand__name {
+  color: var(--color-red);
+  font-family: 'Lobster', cursive;
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 1.05;
   letter-spacing: 0;
 }
 
-.brand .brand__title {
-  max-width: 320px;
-  font-size: 1.42rem;
+.brand__affiliation {
+  color: var(--color-red);
+  font-family: 'Lobster', cursive;
+  font-size: 1.05rem;
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: 0;
+  margin-top: 2px;
 }
 
 .brand small {
@@ -3728,14 +3735,13 @@ h3 {
     height: 52px;
   }
 
-  .brand strong {
-    max-width: min(52vw, 280px);
+  .brand__name {
     font-size: 1.08rem;
     line-height: 1.2;
   }
 
-  .brand .brand__title {
-    font-size: 1.18rem;
+  .brand__affiliation {
+    font-size: 0.88rem;
   }
 
   .nav-toggle {

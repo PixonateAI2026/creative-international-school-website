@@ -14,8 +14,13 @@ function cleanTitle(title) {
 
 const totalPhotos = galleryItems.reduce((total, item) => total + item.count, 0);
 const years = [...new Set(galleryItems.map((item) => item.year))];
-const academicYearOrder = ['2023-24', '2024-25', '2025-26', '2026-27'];
-const gallerySections = academicYearOrder
+const gallerySections = [...years]
+  .sort((leftYear, rightYear) => {
+    const leftStart = Number(leftYear.split('-')[0]);
+    const rightStart = Number(rightYear.split('-')[0]);
+
+    return rightStart - leftStart;
+  })
   .map((year) => {
     const albums = galleryItems.filter((item) => item.year === year && item.count > 0);
     const photoCount = albums.reduce((total, item) => total + item.count, 0);

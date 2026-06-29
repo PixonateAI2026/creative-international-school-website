@@ -415,6 +415,26 @@ const galleryItemsData = [
     ],
     "cover": "/gallery/2026-27-sholka-recitation/01.jpg",
     "count": 7
+  },
+  {
+    "title": "Yoga Day",
+    "year": "2026-27",
+    "slug": "2026-27-Yoga-day",
+    "source": "Yoga day",
+    "images": [
+      "/gallery/2026-27-Yoga-day/1.jpeg",
+      "/gallery/2026-27-Yoga-day/2.jpeg",
+      "/gallery/2026-27-Yoga-day/3.jpeg",
+      "/gallery/2026-27-Yoga-day/4.jpeg",
+      "/gallery/2026-27-Yoga-day/5.jpeg",
+      "/gallery/2026-27-Yoga-day/6.jpeg",
+      "/gallery/2026-27-Yoga-day/7.jpeg",
+      "/gallery/2026-27-Yoga-day/8.jpeg",
+      "/gallery/2026-27-Yoga-day/9.jpeg",
+      "/gallery/2026-27-Yoga-day/10.jpeg"
+    ],
+    "cover": "/gallery/2026-27-Yoga-day/1.jpeg",
+    "count": 10
   }
 ];
 

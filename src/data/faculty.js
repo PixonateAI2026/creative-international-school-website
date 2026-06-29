@@ -4,7 +4,7 @@ const facultyData = [
   {
     name: 'Ms. Anita H. Chaudhari',
     designation: 'Principal',
-    photo: '/faculty/Anita-Chaudhari.png',
+    photo: '/faculty/.png',
   },
   {
     name: 'Mr. Amrut Dashrath Koli',
