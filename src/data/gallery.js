@@ -2,6 +2,44 @@ import { assetPath } from '../utils/assets.js';
 
 const galleryItemsData = [
   {
+    "title": "Mathematics Week",
+    "year": "2023-24",
+    "slug": "2023-24-Mathematics-week",
+    "source": "Mathematics Week",
+    "images": [
+      "/gallery/2023-24-Mathematics-week/1.jpeg",
+      "/gallery/2023-24-Mathematics-week/2.jpeg",
+      "/gallery/2023-24-Mathematics-week/3.jpeg",
+      "/gallery/2023-24-Mathematics-week/4.jpeg",
+      "/gallery/2023-24-Mathematics-week/5.jpeg",
+      "/gallery/2023-24-Mathematics-week/6.jpeg",
+      "/gallery/2023-24-Mathematics-week/7.jpeg",
+      "/gallery/2023-24-Mathematics-week/8.jpeg",
+      "/gallery/2023-24-Mathematics-week/9.jpeg"
+    ],
+    "cover": "/gallery/2023-24-Mathematics-week/1.jpeg",
+    "count": 9
+  },
+  {
+    "title": "Old",
+    "year": "2023-24",
+    "slug": "2023-24-Old",
+    "source": "Old",
+    "images": [
+      "/gallery/2023-24-Old/FB_IMG_1782723312899.jpg",
+      "/gallery/2023-24-Old/FB_IMG_1782723318046.jpg",
+      "/gallery/2023-24-Old/FB_IMG_1782723322501.jpg",
+      "/gallery/2023-24-Old/FB_IMG_1782723326381.jpg",
+      "/gallery/2023-24-Old/FB_IMG_1782723346821.jpg",
+      "/gallery/2023-24-Old/FB_IMG_1782723622865.jpg",
+      "/gallery/2023-24-Old/FB_IMG_1782723627242.jpg",
+      "/gallery/2023-24-Old/FB_IMG_1782723630174.jpg",
+      "/gallery/2023-24-Old/FB_IMG_1782723632365.jpg"
+    ],
+    "cover": "/gallery/2023-24-Old/FB_IMG_1782723312899.jpg",
+    "count": 9
+  },
+  {
     "title": "Achievement 25",
     "year": "2025-26",
     "slug": "2025-26-achievement-25",

@@ -11,25 +11,23 @@ function cleanTitle(title) {
     .replace('Roll Play', 'Role Play');
 }
 
-const galleryPreviewItems = [
-  {
-    category: 'Co-curricular',
-    slug: '2025-26-science-exhibition-25',
-  },
-  {
-    category: 'Events - Culture Programms',
-    slug: '2025-26-annual-function-25-photo',
-  },
-  {
-    category: 'Sport - Pickle ball and Turf cricket',
-    slug: '2025-26-sport-day-25',
-  },
-]
-  .map((preview) => {
-    const album = galleryItems.find((item) => item.slug === preview.slug);
-    return album ? { ...album, category: preview.category } : null;
+const galleryPreviewItems = [...galleryItems]
+  .filter((item) => item.count > 0)
+  .sort((leftItem, rightItem) => {
+    const yearDifference =
+      Number(rightItem.year.split('-')[0]) - Number(leftItem.year.split('-')[0]);
+
+    if (yearDifference !== 0) {
+      return yearDifference;
+    }
+
+    return rightItem.count - leftItem.count;
   })
-  .filter(Boolean);
+  .slice(0, 3)
+  .map((item) => ({
+    ...item,
+    category: item.year,
+  }));
 
 export default function PhotoGalleryPreview() {
   return (
@@ -38,10 +36,10 @@ export default function PhotoGalleryPreview() {
         <div className="photo-gallery-preview__header">
           <div>
             <p className="eyebrow">Photo Gallery</p>
-            <h2>Events, Culture Programms, Pickle ball and Turf cricket</h2>
+            <h2>School Events and Activities</h2>
             <p>
-              A glimpse of active school life where students explore talents, celebrate culture,
-              and build confidence through participation.
+              Browse recent albums from celebrations, exhibitions, sports, and classroom
+              activities across the school year.
             </p>
           </div>
           <Button to="/gallery" variant="outline">
