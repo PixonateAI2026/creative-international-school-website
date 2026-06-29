@@ -1,9 +1,10 @@
 import PageTransition from '../../components/common/PageTransition.jsx';
 import SectionTitle from '../../components/common/SectionTitle.jsx';
+import { assetPath } from '../../utils/assets.js';
 
 const schoolFacts = [
   { value: '2017', label: 'Established with a clear academic vision' },
-  { value: 'Nursery - Std 10', label: 'Classes' },
+  { value: 'Nursery - Grade 10', label: 'Classes' },
 ];
 
 
@@ -11,7 +12,12 @@ const schoolFacts = [
 export default function School() {
   return (
     <PageTransition>
-      <section className="page-hero page-hero--school">
+      <section
+        className="page-hero page-hero--school"
+        style={{
+          backgroundImage: `linear-gradient(90deg, rgba(37, 40, 41, 0.86), rgba(0, 136, 141, 0.42), rgba(207, 22, 133, 0.2)), url('${assetPath('/gallery/2025-26-science-exhibition-25/01.jpg')}')`,
+        }}
+      >
         <div className="container">
           <p className="eyebrow">About</p>
           <h1>Creative International School</h1>
@@ -29,7 +35,7 @@ export default function School() {
             />
             <p>
               Creative International School was established in the year 2017. The school has
-              classes from Nursery up to Std 10, with a student-focused learning environment for
+              classes from Nursery up to 10th, with a student-focused learning environment for
               steady academic and personal growth.
             </p>
             <p>

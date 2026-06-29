@@ -1,5 +1,5 @@
 import PageTransition from '../../components/common/PageTransition.jsx';
-import img from "../../../public/faculty/Anita-Chaudhari.png"
+import { assetPath } from '../../utils/assets.js';
 
 const principalValues = [
   { title: 'Hard work with consistency', label: 'Effort' },
@@ -37,7 +37,7 @@ export default function Principal() {
 
           <div className="principal-page__media">
             <img
-              src={""}
+              src={assetPath('/faculty/Anita-Chaudhari.png')}
               alt="Ms. Anita Chaudhari, principal"
             />
             <div className="principal-page__badge">

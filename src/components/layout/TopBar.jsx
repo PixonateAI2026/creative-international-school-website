@@ -1,32 +1,54 @@
 import { Link } from 'react-router-dom';
 import { schoolContact } from '../../utils/contact.js';
+import { assetPath } from '../../utils/assets.js';
+
+function Icon({ viewBox = '0 0 24 24', children }) {
+  return (
+    <svg viewBox={viewBox} aria-hidden="true" focusable="false">
+      {children}
+    </svg>
+  );
+}
 
 const topbarLinks = [
   {
-    label: 'Google Map',
-    href: schoolContact.mapUrl,
+    label: 'Facebook',
+    href: schoolContact.facebookUrl,
+    color: '#1877f2',
     icon: (
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M12 2.5c-3.6 0-6.5 2.8-6.5 6.3 0 4.7 6.5 12.7 6.5 12.7s6.5-8 6.5-12.7c0-3.5-2.9-6.3-6.5-6.3Zm0 9a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2Z" />
-      </svg>
+      <Icon>
+        <path d="M13.57 21v-8.2h2.75l.41-3.2h-3.16V7.56c0-.93.26-1.56 1.6-1.56H16.7V3.14c-.75-.08-1.5-.14-2.25-.14-2.23 0-3.75 1.36-3.75 3.86V9.6H8.18v3.2h2.52V21h2.87Z" />
+      </Icon>
     ),
   },
   {
-    label: 'Facebook',
-    href: schoolContact.facebookUrl,
+    label: 'Instagram',
+    href: schoolContact.instagramUrl,
+    color: '#e1306c',
     icon: (
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M14 8.2V6.9c0-.6.4-.9 1-.9h1.4V3.5c-.7-.1-1.5-.2-2.2-.2-2.3 0-3.9 1.4-3.9 4v.9H7.8V11h2.5v9.5h3.1V11H16l.4-2.8H14Z" />
-      </svg>
+      <Icon>
+        <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 1.8A3.2 3.2 0 0 0 3.8 7v10A3.2 3.2 0 0 0 7 20.2h10a3.2 3.2 0 0 0 3.2-3.2V7A3.2 3.2 0 0 0 17 3.8H7Zm5 2.7A5.5 5.5 0 1 1 6.5 12 5.5 5.5 0 0 1 12 6.5Zm0 1.8A3.7 3.7 0 1 0 15.7 12 3.7 3.7 0 0 0 12 8.3Zm5.75-2.55a1.3 1.3 0 1 1-1.3 1.3 1.3 1.3 0 0 1 1.3-1.3Z" />
+      </Icon>
     ),
   },
   {
     label: 'YouTube',
     href: schoolContact.youtubeUrl,
+    color: '#ff0000',
     icon: (
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M21.4 7.1a3 3 0 0 0-2.1-2.1C17.5 4.5 12 4.5 12 4.5s-5.5 0-7.3.5a3 3 0 0 0-2.1 2.1A31 31 0 0 0 2.1 12c0 1.7.1 3.4.5 4.9a3 3 0 0 0 2.1 2.1c1.8.5 7.3.5 7.3.5s5.5 0 7.3-.5a3 3 0 0 0 2.1-2.1c.4-1.5.5-3.2.5-4.9s-.1-3.4-.5-4.9ZM10 15.4V8.6l5.8 3.4-5.8 3.4Z" />
-      </svg>
+      <Icon>
+        <path d="M21.58 7.19a2.76 2.76 0 0 0-1.94-1.95C17.92 4.78 12 4.78 12 4.78s-5.92 0-7.64.46A2.76 2.76 0 0 0 2.42 7.2 29 29 0 0 0 2 12a29 29 0 0 0 .42 4.81 2.76 2.76 0 0 0 1.94 1.95c1.72.46 7.64.46 7.64.46s5.92 0 7.64-.46a2.76 2.76 0 0 0 1.94-1.95A29 29 0 0 0 22 12a29 29 0 0 0-.42-4.81ZM9.95 15.5v-7L16 12l-6.05 3.5Z" />
+      </Icon>
+    ),
+  },
+  {
+    label: 'Google Map',
+    href: schoolContact.mapUrl,
+    color: '#34a853',
+    icon: (
+      <Icon>
+        <path d="M12 2.25c-3.73 0-6.75 2.95-6.75 6.6 0 5.17 6.75 12.9 6.75 12.9s6.75-7.73 6.75-12.9c0-3.65-3.02-6.6-6.75-6.6Zm0 9.35a2.75 2.75 0 1 1 0-5.5 2.75 2.75 0 0 1 0 5.5Z" />
+      </Icon>
     ),
   },
 ];
@@ -37,15 +59,15 @@ export default function TopBar() {
       <div className="container topbar__inner">
         <div className="topbar__contact" aria-label="School contact information">
           <a href={`tel:${schoolContact.phone}`}>
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2c.3-.3.8-.4 1.2-.3 1.3.4 2.7.6 4.1.6.7 0 1.3.6 1.3 1.3v3.5c0 .7-.6 1.3-1.3 1.3C10.4 21.6 2.4 13.6 2.4 3.3 2.4 2.6 3 2 3.7 2h3.5c.7 0 1.3.6 1.3 1.3 0 1.4.2 2.8.6 4.1.1.4 0 .9-.3 1.2l-2.2 2.2Z" />
-            </svg>
+            <Icon>
+              <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1.5 1.5 0 0 1 1.53-.36c1.12.37 2.31.57 3.56.57A1.5 1.5 0 0 1 22 16.89V20a1.5 1.5 0 0 1-1.5 1.5C10.28 21.5 2.5 13.72 2.5 4.5A1.5 1.5 0 0 1 4 3h3.11a1.5 1.5 0 0 1 1.5 1.5c0 1.25.2 2.44.57 3.56a1.5 1.5 0 0 1-.36 1.53l-2.2 2.2Z" />
+            </Icon>
             <span>{schoolContact.phone}</span>
           </a>
           <a href={`mailto:${schoolContact.email}`}>
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M4 5h16c1.1 0 2 .9 2 2v10c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V7c0-1.1.9-2 2-2Zm8 7.4L4.7 7H4v.6l8 5.9 8-5.9V7h-.7L12 12.4Z" />
-            </svg>
+            <Icon>
+              <path d="M3 5.25h18A2.25 2.25 0 0 1 23.25 7.5v9A2.25 2.25 0 0 1 21 18.75H3A2.25 2.25 0 0 1 .75 16.5v-9A2.25 2.25 0 0 1 3 5.25Zm0 1.5a.75.75 0 0 0-.75.75v.23l9.3 5.74a.9.9 0 0 0 .9 0l9.3-5.74V7.5a.75.75 0 0 0-.75-.75H3Zm18 10.5a.75.75 0 0 0 .75-.75V9.49l-8.51 5.25a2.4 2.4 0 0 1-2.48 0L2.25 9.49v7.01c0 .41.34.75.75.75h18Z" />
+            </Icon>
             <span>{schoolContact.email}</span>
           </a>
         </div>
@@ -55,7 +77,7 @@ export default function TopBar() {
           </Link>
           <a
             className="topbar__disclosure"
-            href="/disclosures/Mandatory-Disclosure-Details-_-SARAS-4.0.pdf"
+            href={assetPath('/disclosures/Mandatory-Disclosure-Details-_-SARAS-4.0.pdf')}
             target="_blank"
             rel="noreferrer"
           >
@@ -66,6 +88,7 @@ export default function TopBar() {
               className="topbar__icon-link"
               href={item.href}
               key={item.label}
+              style={{ color: item.color }}
               target="_blank"
               rel="noreferrer"
               aria-label={item.label}

@@ -1,5 +1,5 @@
 import PageTransition from '../../components/common/PageTransition.jsx';
-import director_img from "../../../public/faculty/Director.png"
+import { assetPath } from '../../utils/assets.js';
 
 const directorFocus = [
   { title: 'Basic education with strong foundations', label: '01' },
@@ -16,7 +16,7 @@ export default function Director() {
         <div className="container director-page__grid">
           <div className="director-page__media">
             <img
-              src={director_img}
+              src={assetPath('/faculty/Director.png')}
               alt="School director"
             />
             <div className="director-page__label">

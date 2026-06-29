@@ -150,13 +150,18 @@ textarea {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
+  gap: 24x;
+  font-family: Lobster
 }
 
 .brand {
   display: inline-flex;
   align-items: center;
   gap: 12px;
+}
+
+.brand__text {
+  display: block;
 }
 
 .brand__mark {
@@ -184,11 +189,16 @@ textarea {
 
 .brand strong {
   max-width: 250px;
-  color: var(--color-primary-dark);
-  font-size: 1.08rem;
+  color: var(--color-primary);
+  font-size: 1.18rem;
   font-weight: 900;
   line-height: 1.12;
   letter-spacing: 0;
+}
+
+.brand .brand__title {
+  max-width: 320px;
+  font-size: 1.42rem;
 }
 
 .brand small {
@@ -1182,9 +1192,12 @@ h3 {
 }
 
 .page-hero--school {
-  background-image:
-    linear-gradient(90deg, rgba(37, 40, 41, 0.86), rgba(0, 136, 141, 0.42), rgba(207, 22, 133, 0.2)),
-    url('/gallery/2025-26-science-exhibition-25/01.jpg');
+  background-image: linear-gradient(
+    90deg,
+    rgba(37, 40, 41, 0.86),
+    rgba(0, 136, 141, 0.42),
+    rgba(207, 22, 133, 0.2)
+  );
   background-position: center;
 }
 
@@ -3717,8 +3730,12 @@ h3 {
 
   .brand strong {
     max-width: min(52vw, 280px);
-    font-size: 0.98rem;
+    font-size: 1.08rem;
     line-height: 1.2;
+  }
+
+  .brand .brand__title {
+    font-size: 1.18rem;
   }
 
   .nav-toggle {

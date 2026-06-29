@@ -1,4 +1,6 @@
-export const galleryItems = [
+import { assetPath } from '../utils/assets.js';
+
+const galleryItemsData = [
   {
     "title": "Achievement 25",
     "year": "2025-26",
@@ -415,3 +417,9 @@ export const galleryItems = [
     "count": 7
   }
 ];
+
+export const galleryItems = galleryItemsData.map((item) => ({
+  ...item,
+  cover: assetPath(item.cover),
+  images: item.images.map(assetPath),
+}));

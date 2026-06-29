@@ -2,12 +2,13 @@ import { useState } from 'react';
 import PageTransition from '../../components/common/PageTransition.jsx';
 import Button from '../../components/common/Button.jsx';
 import SectionTitle from '../../components/common/SectionTitle.jsx';
+import { assetPath } from '../../utils/assets.js';
 
 const currentYearPamphlets = [
   '/gallery/2026-27-admission-pamplet/01.jpg',
   '/gallery/2026-27-admission-pamplet/02.jpg',
   '/gallery/2026-27-admission-pamplet/03.jpg',
-];
+].map(assetPath);
 
 const requiredDocuments = [
   'Aadhar Card',
@@ -41,7 +42,7 @@ export default function Admission() {
               </label>
               <label>
                 Class for Admission
-                <input type="text" name="className" placeholder="Nursery to Std 10" />
+                <input type="text" name="className" placeholder="Nursery to 10th" />
               </label>
               <label>
                 Parent Mobile Number

@@ -1,5 +1,6 @@
 import PageTransition from '../../components/common/PageTransition.jsx';
 import SectionTitle from '../../components/common/SectionTitle.jsx';
+import { assetPath } from '../../utils/assets.js';
 
 const disclosureDocuments = [
   {
@@ -85,7 +86,7 @@ const disclosureDocuments = [
 ];
 
 function getDisclosureHref(file) {
-  return `/disclosures/${encodeURIComponent(file)}`;
+  return assetPath(`/disclosures/${encodeURIComponent(file)}`);
 }
 
 export default function Disclosure() {

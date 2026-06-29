@@ -31,7 +31,7 @@ export default function AboutPreview() {
               <span>Years</span>
             </div>
             <div className="about-preview__stat about-preview__stat--teal">
-              <strong>Nursery - Std 10</strong>
+              <strong>Nursery - Grade 10</strong>
               <span>Classes</span>
             </div>
             <div className="about-preview__stat about-preview__stat--pink">

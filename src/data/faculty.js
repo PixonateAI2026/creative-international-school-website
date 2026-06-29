@@ -1,4 +1,6 @@
-export const faculty = [
+import { assetPath } from '../utils/assets.js';
+
+const facultyData = [
   {
     name: 'Ms. Anita H. Chaudhari',
     designation: 'Principal',
@@ -165,3 +167,8 @@ export const faculty = [
     photo: '/faculty/yogeshwari-chitte.jpeg',
   },
 ];
+
+export const faculty = facultyData.map((member) => ({
+  ...member,
+  photo: assetPath(member.photo),
+}));
